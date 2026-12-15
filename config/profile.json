@@ -1,0 +1,67 @@
+{
+  "candidate_location": "Gabes, Tunisia",
+  "work_authorisation": "Tunisian citizen; do not claim EU/UK work authorisation. Remote roles must explicitly accept applicants based in Tunisia or be flagged for eligibility review.",
+  "languages": [
+    "Arabic",
+    "English",
+    "French",
+    "German"
+  ],
+  "target_titles": [
+    "Market Research Analyst",
+    "Junior Business Analyst",
+    "Research Associate",
+    "Product Data Analyst",
+    "Growth Analyst",
+    "BI Analyst",
+    "B2B Market Research Specialist",
+    "Business Development Analyst",
+    "Research Assistant",
+    "Market Intelligence Analyst"
+  ],
+  "positive_keywords": [
+    "market research",
+    "market intelligence",
+    "business analysis",
+    "business analyst",
+    "research associate",
+    "consumer insights",
+    "product analyst",
+    "product data",
+    "growth analyst",
+    "business intelligence",
+    "power bi",
+    "excel",
+    "dashboard",
+    "kpi",
+    "b2b research",
+    "lead research",
+    "prospect research",
+    "data analysis"
+  ],
+  "negative_keywords": [
+    "senior",
+    "staff",
+    "principal",
+    "director",
+    "head of",
+    "10+ years",
+    "native german",
+    "german native",
+    "must be based in germany",
+    "must be located in the united states",
+    "security clearance"
+  ],
+  "preferred_work_modes": [
+    "remote",
+    "hybrid"
+  ],
+  "preferred_locations": [
+    "Tunisia",
+    "Remote - Europe",
+    "Remote - EMEA",
+    "Worldwide"
+  ],
+  "exclude_linkedin": true,
+  "min_score": 4
+}

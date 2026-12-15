@@ -1,0 +1,38 @@
+name: Daily job discovery
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 08:17 UTC = 09:17 Tunisia time during winter (UTC+1)
+    - cron: "17 8 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out private repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Discover and rank vacancies
+        run: python -m app.main
+      - name: Save database to private repository
+        run: |
+          git config user.name "jobhunter-bot"
+          git config user.email "jobhunter-bot@users.noreply.github.com"
+          git add data/jobs.sqlite
+          git diff --cached --quiet || (git commit -m "Update job discovery database" && git push)
+      - name: Upload discovery report
+        uses: actions/upload-artifact@v4
+        with:
+          name: jobhunter-report
+          path: reports/latest.md
+          retention-days: 14
