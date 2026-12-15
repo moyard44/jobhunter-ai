@@ -1,0 +1,20 @@
+{
+  "greenhouse": [
+    {
+      "company": "Example research company",
+      "token": "REPLACE_WITH_GREENHOUSE_BOARD_TOKEN"
+    }
+  ],
+  "lever": [
+    {
+      "company": "Example remote company",
+      "site": "REPLACE_WITH_LEVER_SITE"
+    }
+  ],
+  "ashby": [
+    {
+      "company": "Example SaaS company",
+      "board": "REPLACE_WITH_ASHBY_BOARD"
+    }
+  ]
+}
